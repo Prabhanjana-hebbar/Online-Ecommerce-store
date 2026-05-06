@@ -1,0 +1,127 @@
+body{
+    margin:auto;
+    padding:0.56%;
+    margin-top:0.5px;
+}
+
+
+nav{
+    background-color: beige;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    text-decoration: none;
+}
+
+.nav-list{
+   display: flex;
+   align-items:stretch;
+   justify-content: space-around;
+   list-style-type: none;
+   width:100%;
+   padding:0;
+}
+
+.nav-list li{
+    display: inline;
+    margin:0px;
+}
+
+.nav-list li a:hover{
+    border:0.5px solid rgb(45, 190, 248);
+    background-color: rgb(199, 204, 209);
+    border-radius:10%;
+    padding:6px;
+}
+
+.nav-list li a:active{
+    border:0.6px solid rgb(101, 120, 157);
+    background-color: rgb(217, 232, 247);
+    padding:5px;
+}
+
+.nav-list li a:visited{
+    border:0.6px solid rgb(216, 253, 156);
+    background-color: rgb(209, 230, 251);
+    padding:5px;
+} 
+
+#caption-1{
+    position:absolute;
+    top:40%;
+    left:5%;
+    color:rgb(242, 240, 249);
+    font-size:3vw;
+    animation-name:caption-fade;
+    animation-duration: 2s;
+    text-decoration: transparent;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 6px;
+}
+
+@keyframes caption-fade{
+    0% {opacity:0; top:0%;}
+    100% {opacity:1; top:40%;}
+}
+
+.categories{
+    display:flex;
+    overflow:auto;
+    position: relative;
+    justify-content: space-around;
+    
+}
+
+#popular-feature{
+    text-align: center;
+}
+
+.product-wrapper{
+    text-align: center;
+    position: relative;
+    background-color:blanchedalmond;
+    border-style: solid;
+    border-radius:20px;
+    border-width:2px;
+    max-width:20%;
+    margin-top:8px;
+    animation-name: product-wrap-anim;
+    animation-duration: 2s;
+    border-color:blanchedalmond;
+    font-size:18px;
+    font-weight:700;
+    color:saddlebrown
+}
+
+@keyframes product-wrap-anim{
+    0% {opacity:0; margin-top:500px;}
+    100% {opacity:1; margin-top:8px;}
+}
+
+.product-wrapper img{
+    max-width:100%;
+    position: relative;
+    top:1px;
+    
+}
+
+.product-wrapper button{
+    border:1.6px solid rgb(118, 69, 69);
+    background-color: rgb(222, 152, 111);
+    padding:4.2px;
+    margin:6.7px;
+    border-radius:8%;
+    font-size:16px;
+    color:white;
+    
+}
+.product-wrapper button:hover{
+    border-radius:8%;
+    border:1.7px solid skyblue;
+    color:rgb(0, 0, 0);
+    padding:5px;
+    background-color:rgb(245, 245, 224);
+}
